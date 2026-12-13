@@ -1,7 +1,7 @@
 # 📂 KUŹNIA_OPERATORÓW // INŻYNIERIA_AI_2027
 
-![Status](https://img.shields.io/badge/STATUS-KALIBRACJA_SYSTEMU-orange?style=for-the-badge)
-![Rekrutacja](https://img.shields.io/badge/WHITELIST-01.11.2026--31.12.2026-blue?style=for-the-badge)
+![Status](https://img.shields.io/badge/STATUS-NABÓR_OTWARTY-00f2ff?style=for-the-badge)
+![Rekrutacja](https://img.shields.io/badge/WHITELIST-01.11.2026--28.02.2027-blue?style=for-the-badge)
 
 ### 🚩 SYSTEM_MANIFEST
 Uzbrajamy inżynierów nowej generacji w technologie dające całkowitą suwerenność. Budujemy systemy AI, które działają lokalnie, są bezpieczne i skalowalne. Eliminujemy uzależnienie od SaaS na rzecz autorskiego stosu technologicznego.
@@ -11,18 +11,18 @@ Uzbrajamy inżynierów nowej generacji w technologie dające całkowitą suweren
 ## ⚡ PROTOKOŁY_AKTYWNE
 
 ### [01] PROTOKÓŁ_BOOTCAMP // AI_ENGINEERING
-*   **CEL:** Opanowanie standardu MCP, PydanticAI i budowa systemów agentycznych.
-*   **START:** 01.02.2027
+* **CEL:** Praca z agentem kodującym, standard MCP, PydanticAI i budowa systemów agentycznych.
+* **START:** 05.04.2027
 
 ### [02] PROTOKÓŁ_FINANCIAL // QUANT_AI
-*   **CEL:** Budowa systemów GraphRAG i agentów finansowych dla rynków kapitałowych.
-*   **START:** 01.02.2027
+* **CEL:** Budowa silników backtestingowych, systemów GraphRAG i agentów finansowych dla rynków kapitałowych.
+* **START:** 05.04.2027
 
 ### [03] PROTOKÓŁ_NEURAL // ARCHITEKT_NEURALNY
-*   **CEL:** Projektowanie własnych SLM (Small Language Models) i mechanizmy Attention.
-*   **START:** 01.02.2027
+* **CEL:** PyTorch od podstaw, projektowanie własnych SLM (Small Language Models), mechanizmy Attention i kwantyzacja.
+* **START:** 05.04.2027
 
-> Każda z grup startuje 01.02.2027 pod warunkiem zebrania minimalnego składu.
+> Start każdego programu 05.04.2027 jest pewny, niezależnie od liczby osób w grupie (grupy do 10 osób). W cenie każdego programu aplikacja **English for AI Engineers**.
 
 ---
 
@@ -30,15 +30,14 @@ Uzbrajamy inżynierów nowej generacji w technologie dające całkowitą suweren
 
 | ETAP | OPIS | TERMIN |
 | :--- | :--- | :--- |
-| **WHITELIST** | Otwarcie zapisów na listę oczekujących | **01.11.2026 – 31.12.2026** |
-| **PRE-SALE** | Okno zakupowe z rabatem 5% | **01.01.2027 – 31.01.2027** |
-| **DEPLOYMENT** | Start pierwszych sesji LIVE | **01.02.2027** |
+| **WHITELIST** | Zapisy na listę oczekujących (miejsce w grupie + rabat -10%, bez zobowiązań) | **01.11.2026 - 28.02.2027** |
+| **DEPLOYMENT** | Start pierwszych sesji LIVE (20 tygodni, 2 x 120 min tygodniowo) | **05.04.2027** |
 
 ---
 
-## 🛠️ KONTAKT_I_DOSTĘP
-- **WHITELIST:** [ DOŁĄCZ_DO_KOLEJKI ]
-- **PLATFORMA:** [ SYSTEM_SYNC ]
-- **DOKUMENTACJA:** [ PUBLIC_RESOURCES ]
+## 🛰️ KONTAKT_I_DOSTĘP
+- **STRONA I WHITELISTA:** [takzenai-hub.pl](https://takzenai-hub.pl/)
+- **KONTAKT / ZAPISY:** takzen.app@gmail.com
+- **DOKUMENTACJA:** [PUBLIC_RESOURCES](https://github.com/KUZNIA-OPERATOROW/PUBLIC_RESOURCES)
 
 > "Suwerenność techniczna to jedyna waluta przyszłości."
